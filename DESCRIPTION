@@ -1,0 +1,20 @@
+Package: eliseb
+Title: ThinkR Training Package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Elise", "Bonotto", , "elise.bonotto@pierre-fabre.com", role = c("aut", "cre"))
+Description: Nothing for the moment.
+License: GPL-3
+Imports: 
+    magrittr,
+    stats,
+    stringr
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat
+VignetteBuilder: 
+    knitr
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
